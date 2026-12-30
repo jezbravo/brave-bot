@@ -12,7 +12,7 @@
   "dependencies": {
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "vercel": "^34.1.11"
+    "vercel": "^69.11.1"
   },
   "devDependencies": {
     "@types/react": "^18.2.66",
